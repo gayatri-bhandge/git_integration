@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-18 13:22:09</sys_created_on>
+        <sys_id>db6acad5c3360310e1b8171ed40131e3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2202545_github_0_incident_table.x_2202545_github_0.admin</sys_name>
+        <sys_package display_value="GitHub Integration" source="x_2202545_github_0">a0a8ced1c3360310e1b8171ed4013101</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GitHub Integration">a0a8ced1c3360310e1b8171ed4013101</sys_scope>
+        <sys_security_acl display_value="x_2202545_github_0_incident_table">d76acad5c3360310e1b8171ed40131de</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_db6acad5c3360310e1b8171ed40131e3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-18 13:22:09</sys_updated_on>
+        <sys_user_role display_value="x_2202545_github_0.admin" name="x_2202545_github_0.admin">b8a8ced1c3360310e1b8171ed4013186</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
